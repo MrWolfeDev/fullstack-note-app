@@ -1,0 +1,15 @@
+package NoteCore;
+
+@org.springframework.boot.autoconfigure.SpringBootApplication()
+@org.springframework.data.jpa.repository.config.EnableJpaAuditing()
+@org.springframework.cache.annotation.EnableCaching()
+@org.springframework.scheduling.annotation.EnableAsync()
+@org.springframework.transaction.annotation.EnableTransactionManagement()
+@org.springframework.boot.context.properties.ConfigurationPropertiesScan()
+@kotlin.Metadata(mv = {1, 9, 0}, k = 1, xi = 48, d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\b\u0017\u0018\u00002\u00020\u0001B\u0005\u00a2\u0006\u0002\u0010\u0002\u00a8\u0006\u0003"}, d2 = {"LNoteCore/NoteCoreApplication;", "", "()V", "NoteCore"})
+public class NoteCoreApplication {
+    
+    public NoteCoreApplication() {
+        super();
+    }
+}

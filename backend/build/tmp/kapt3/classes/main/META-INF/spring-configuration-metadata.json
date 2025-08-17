@@ -1,0 +1,117 @@
+{
+  "groups": [
+    {
+      "name": "app",
+      "type": "NoteCore.config.AppProperties",
+      "sourceType": "NoteCore.config.AppProperties"
+    },
+    {
+      "name": "app.contact",
+      "type": "NoteCore.config.AppProperties$Contact",
+      "sourceType": "NoteCore.config.AppProperties",
+      "sourceMethod": "getContact()"
+    },
+    {
+      "name": "app.notes",
+      "type": "NoteCore.config.AppProperties$Notes",
+      "sourceType": "NoteCore.config.AppProperties",
+      "sourceMethod": "getNotes()"
+    },
+    {
+      "name": "app.security",
+      "type": "NoteCore.config.AppProperties$Security",
+      "sourceType": "NoteCore.config.AppProperties",
+      "sourceMethod": "getSecurity()"
+    },
+    {
+      "name": "app.security.cors",
+      "type": "NoteCore.config.AppProperties$Security$Cors",
+      "sourceType": "NoteCore.config.AppProperties$Security",
+      "sourceMethod": "getCors()"
+    },
+    {
+      "name": "app.security.jwt",
+      "type": "NoteCore.config.AppProperties$Security$Jwt",
+      "sourceType": "NoteCore.config.AppProperties$Security",
+      "sourceMethod": "getJwt()"
+    }
+  ],
+  "properties": [
+    {
+      "name": "app.contact.email",
+      "type": "java.lang.String",
+      "sourceType": "NoteCore.config.AppProperties$Contact"
+    },
+    {
+      "name": "app.contact.name",
+      "type": "java.lang.String",
+      "sourceType": "NoteCore.config.AppProperties$Contact"
+    },
+    {
+      "name": "app.description",
+      "type": "java.lang.String",
+      "sourceType": "NoteCore.config.AppProperties"
+    },
+    {
+      "name": "app.name",
+      "type": "java.lang.String",
+      "sourceType": "NoteCore.config.AppProperties"
+    },
+    {
+      "name": "app.notes.default-page-size",
+      "type": "java.lang.Integer",
+      "sourceType": "NoteCore.config.AppProperties$Notes",
+      "defaultValue": 0
+    },
+    {
+      "name": "app.notes.max-content-length",
+      "type": "java.lang.Integer",
+      "sourceType": "NoteCore.config.AppProperties$Notes",
+      "defaultValue": 0
+    },
+    {
+      "name": "app.notes.max-page-size",
+      "type": "java.lang.Integer",
+      "sourceType": "NoteCore.config.AppProperties$Notes",
+      "defaultValue": 0
+    },
+    {
+      "name": "app.notes.max-title-length",
+      "type": "java.lang.Integer",
+      "sourceType": "NoteCore.config.AppProperties$Notes",
+      "defaultValue": 0
+    },
+    {
+      "name": "app.security.cors.allowed-headers",
+      "type": "java.util.List<java.lang.String>",
+      "sourceType": "NoteCore.config.AppProperties$Security$Cors"
+    },
+    {
+      "name": "app.security.cors.allowed-methods",
+      "type": "java.util.List<java.lang.String>",
+      "sourceType": "NoteCore.config.AppProperties$Security$Cors"
+    },
+    {
+      "name": "app.security.cors.allowed-origins",
+      "type": "java.util.List<java.lang.String>",
+      "sourceType": "NoteCore.config.AppProperties$Security$Cors"
+    },
+    {
+      "name": "app.security.jwt.expiration",
+      "type": "java.lang.Long",
+      "sourceType": "NoteCore.config.AppProperties$Security$Jwt",
+      "defaultValue": 0
+    },
+    {
+      "name": "app.security.jwt.secret",
+      "type": "java.lang.String",
+      "sourceType": "NoteCore.config.AppProperties$Security$Jwt"
+    },
+    {
+      "name": "app.version",
+      "type": "java.lang.String",
+      "sourceType": "NoteCore.config.AppProperties"
+    }
+  ],
+  "hints": []
+}
